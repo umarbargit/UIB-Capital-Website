@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-11-28",
-  "stocksAsOf": "2026-11-27",
+  "asOf": "2026-12-02",
+  "stocksAsOf": "2026-11-30",
   "method": "Combined: 70% stocks, 30% crypto (fixed weights). Time-weighted, after costs; deposits and withdrawals excluded",
   "series": [
     {
@@ -35,50 +35,80 @@
       "date": "2026-11-28",
       "stocks": 100.0079,
       "bench": 101.3272,
-      "crypto": 99.7332,
-      "port": 99.9285
+      "crypto": 99.833,
+      "port": 99.9583
+    },
+    {
+      "date": "2026-11-29",
+      "stocks": 100.0079,
+      "bench": 101.3272,
+      "crypto": 100.7727,
+      "port": 100.2405
+    },
+    {
+      "date": "2026-11-30",
+      "stocks": 100.0356,
+      "bench": 101.9672,
+      "crypto": 101.9002,
+      "port": 100.5964
+    },
+    {
+      "date": "2026-12-01",
+      "stocks": 100.0356,
+      "bench": 102.8201,
+      "crypto": 101.9002,
+      "port": 100.5964
+    },
+    {
+      "date": "2026-12-02",
+      "stocks": 100.0356,
+      "bench": 102.8201,
+      "crypto": 101.8229,
+      "port": 100.5735
     }
   ],
   "stats": {
     "portfolio": {
-      "sinceInception": -0.07,
-      "ytd": -0.07,
-      "maxDrawdown": -0.46
+      "sinceInception": 0.57,
+      "ytd": 0.57,
+      "maxDrawdown": -0.43
     },
     "stocks": {
-      "sinceInception": 0.01,
-      "ytd": 0.01,
+      "sinceInception": 0.04,
+      "ytd": 0.04,
       "maxDrawdown": -0.0
     },
     "crypto": {
-      "sinceInception": -0.27,
-      "ytd": -0.27,
-      "maxDrawdown": -1.55
+      "sinceInception": 1.82,
+      "ytd": 1.82,
+      "maxDrawdown": -1.46
     },
     "benchmark": {
-      "sinceInception": 1.33,
-      "ytd": 1.33,
+      "sinceInception": 2.82,
+      "ytd": 2.82,
       "maxDrawdown": -0.29
     }
   },
   "monthly": {
     "portfolio": {
       "2026": {
-        "11": -0.07
+        "11": 0.6,
+        "12": -0.02
       }
     },
     "benchmark": {
       "2026": {
-        "11": 1.33
+        "11": 1.97,
+        "12": 0.84
       }
     }
   },
   "yearly": {
     "portfolio": {
-      "2026": -0.07
+      "2026": 0.57
     },
     "benchmark": {
-      "2026": 1.33
+      "2026": 2.82
     }
   }
 }
