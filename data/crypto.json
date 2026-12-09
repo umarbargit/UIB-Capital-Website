@@ -1,28 +1,28 @@
 {
   "sample": false,
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "holdings": [
     {
       "symbol": "ETH",
       "name": "Ethereum",
       "yahoo": "ETH-USD",
       "startWeight": 43.9,
-      "weight": 43.7,
+      "weight": 44.1,
       "avgCost": 1677.69,
-      "returnPct": -14.83,
+      "returnPct": -10.28,
       "returnBasis": "since bought",
-      "price": 1428.84
+      "price": 1505.16
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "yahoo": "SOL-USD",
       "startWeight": 56.1,
-      "weight": 56.3,
+      "weight": 55.9,
       "avgCost": 69.64,
-      "returnPct": -14.26,
+      "returnPct": -11.03,
       "returnBasis": "since bought",
-      "price": 59.71
+      "price": 61.96
     }
   ]
 }
