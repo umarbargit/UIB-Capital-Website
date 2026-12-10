@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-10",
-  "stocksAsOf": "2026-12-08",
+  "stocksAsOf": "2026-12-09",
   "method": "Combined: 70% stocks, 30% crypto (fixed weights). Time-weighted, after costs; deposits and withdrawals excluded",
   "series": [
     {
@@ -110,61 +110,61 @@
     },
     {
       "date": "2026-12-09",
-      "stocks": 100.0501,
+      "stocks": 100.0323,
       "bench": 100.8306,
-      "crypto": 85.4436,
-      "port": 95.759
+      "crypto": 89.7596,
+      "port": 97.1982
     },
     {
       "date": "2026-12-10",
-      "stocks": 100.0501,
-      "bench": 100.8306,
-      "crypto": 87.7798,
-      "port": 96.5445
+      "stocks": 100.0323,
+      "bench": 97.8742,
+      "crypto": 84.5077,
+      "port": 95.4921
     }
   ],
   "stats": {
     "portfolio": {
-      "sinceInception": -3.46,
-      "ytd": -3.46,
+      "sinceInception": -4.51,
+      "ytd": -4.51,
       "maxDrawdown": -6.62
     },
     "stocks": {
-      "sinceInception": 0.05,
-      "ytd": 0.05,
-      "maxDrawdown": -0.02
+      "sinceInception": 0.03,
+      "ytd": 0.03,
+      "maxDrawdown": -0.04
     },
     "crypto": {
-      "sinceInception": -12.22,
-      "ytd": -12.22,
+      "sinceInception": -15.49,
+      "ytd": -15.49,
       "maxDrawdown": -21.2
     },
     "benchmark": {
-      "sinceInception": 0.83,
-      "ytd": 0.83,
-      "maxDrawdown": -2.44
+      "sinceInception": -2.13,
+      "ytd": -2.13,
+      "maxDrawdown": -4.83
     }
   },
   "monthly": {
     "portfolio": {
       "2026": {
         "11": 0.6,
-        "12": -4.03
+        "12": -5.07
       }
     },
     "benchmark": {
       "2026": {
         "11": 1.97,
-        "12": -1.11
+        "12": -4.01
       }
     }
   },
   "yearly": {
     "portfolio": {
-      "2026": -3.46
+      "2026": -4.51
     },
     "benchmark": {
-      "2026": 0.83
+      "2026": -2.13
     }
   }
 }

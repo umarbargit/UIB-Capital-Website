@@ -7,22 +7,22 @@
       "name": "Ethereum",
       "yahoo": "ETH-USD",
       "startWeight": 43.9,
-      "weight": 44.2,
+      "weight": 44.8,
       "avgCost": 1677.69,
-      "returnPct": -11.71,
+      "returnPct": -13.72,
       "returnBasis": "since bought",
-      "price": 1481.18
+      "price": 1447.57
     },
     {
       "symbol": "SOL",
       "name": "Solana",
       "yahoo": "SOL-USD",
       "startWeight": 56.1,
-      "weight": 55.8,
+      "weight": 55.2,
       "avgCost": 69.64,
-      "returnPct": -12.62,
+      "returnPct": -16.89,
       "returnBasis": "since bought",
-      "price": 60.85
+      "price": 57.88
     }
   ]
 }
