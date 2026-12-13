@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "holdings": [
     {
       "symbol": "ETH",
@@ -9,9 +9,9 @@
       "startWeight": 43.9,
       "weight": 45.3,
       "avgCost": 1677.69,
-      "returnPct": -12.5,
+      "returnPct": -12.13,
       "returnBasis": "since bought",
-      "price": 1467.94
+      "price": 1474.18
     },
     {
       "symbol": "SOL",
@@ -20,9 +20,9 @@
       "startWeight": 56.1,
       "weight": 54.7,
       "avgCost": 69.64,
-      "returnPct": -17.26,
+      "returnPct": -16.97,
       "returnBasis": "since bought",
-      "price": 57.62
+      "price": 57.82
     }
   ]
 }
