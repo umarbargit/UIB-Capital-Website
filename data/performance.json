@@ -26,24 +26,24 @@
     },
     {
       "date": "2026-12-08",
-      "stocks": 99.9865,
+      "stocks": 99.9866,
       "bench": 99.4891,
       "crypto": 106.4071,
-      "port": 101.9388
+      "port": 101.9389
     },
     {
       "date": "2026-12-09",
-      "stocks": 99.9687,
+      "stocks": 99.9688,
       "bench": 99.5426,
       "crypto": 111.7824,
-      "port": 103.471
+      "port": 103.4711
     },
     {
       "date": "2026-12-10",
-      "stocks": 100.0385,
+      "stocks": 100.0386,
       "bench": 96.624,
       "crypto": 105.2581,
-      "port": 101.7098
+      "port": 101.7099
     },
     {
       "date": "2026-12-11",
@@ -76,23 +76,23 @@
     {
       "date": "2026-12-15",
       "stocks": 100.0715,
-      "bench": 95.7903,
-      "crypto": 101.0595,
-      "port": 100.5196
+      "bench": 94.5734,
+      "crypto": 100.0062,
+      "port": 100.2053
     },
     {
       "date": "2026-12-16",
       "stocks": 100.0715,
-      "bench": 95.7903,
-      "crypto": 100.7123,
-      "port": 100.416
+      "bench": 95.3467,
+      "crypto": 96.6266,
+      "port": 99.1894
     }
   ],
   "stats": {
     "portfolio": {
-      "sinceInception": 0.42,
-      "ytd": 0.42,
-      "maxDrawdown": -2.95
+      "sinceInception": -0.81,
+      "ytd": -0.81,
+      "maxDrawdown": -4.14
     },
     "stocks": {
       "sinceInception": 0.07,
@@ -100,34 +100,34 @@
       "maxDrawdown": -0.03
     },
     "crypto": {
-      "sinceInception": 0.71,
-      "ytd": 0.71,
-      "maxDrawdown": -9.9
+      "sinceInception": -3.37,
+      "ytd": -3.37,
+      "maxDrawdown": -13.56
     },
     "benchmark": {
-      "sinceInception": -4.21,
-      "ytd": -4.21,
-      "maxDrawdown": -4.21
+      "sinceInception": -4.65,
+      "ytd": -4.65,
+      "maxDrawdown": -5.43
     }
   },
   "monthly": {
     "portfolio": {
       "2026": {
-        "12": 0.42
+        "12": -0.81
       }
     },
     "benchmark": {
       "2026": {
-        "12": -4.21
+        "12": -4.65
       }
     }
   },
   "yearly": {
     "portfolio": {
-      "2026": 0.42
+      "2026": -0.81
     },
     "benchmark": {
-      "2026": -4.21
+      "2026": -4.65
     }
   }
 }
