@@ -88,7 +88,7 @@ when the printer comes back on, crypto moves first. nothing tracks liquidity mor
 
 ### 6. what i'm watching
 
-as for stocks, i'll be picking them up at a discount over the next year or two. this is the list.
+as for stocks, i'll be picking them up at a discount over the next 6 - 12 months. this is the list.
 
 **definite buys**
 
