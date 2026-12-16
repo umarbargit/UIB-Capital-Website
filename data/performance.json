@@ -4,209 +4,130 @@
   "method": "Combined: 70% stocks, 30% crypto (fixed weights). Time-weighted, after costs; deposits and withdrawals excluded",
   "series": [
     {
-      "date": "2026-11-24",
+      "date": "2026-12-05",
       "stocks": 100.0,
       "bench": 100.0,
       "crypto": 100.0,
       "port": 100.0
     },
     {
-      "date": "2026-11-25",
-      "stocks": 99.9997,
-      "bench": 99.7106,
-      "crypto": 100.9523,
-      "port": 100.2855
-    },
-    {
-      "date": "2026-11-26",
-      "stocks": 100.0036,
-      "bench": 99.7106,
-      "crypto": 101.3078,
-      "port": 100.3942
-    },
-    {
-      "date": "2026-11-27",
-      "stocks": 100.0079,
-      "bench": 101.3272,
-      "crypto": 101.1319,
-      "port": 100.3449
-    },
-    {
-      "date": "2026-11-28",
-      "stocks": 100.0079,
-      "bench": 101.3272,
-      "crypto": 99.833,
-      "port": 99.9583
-    },
-    {
-      "date": "2026-11-29",
-      "stocks": 100.0079,
-      "bench": 101.3272,
-      "crypto": 100.7727,
-      "port": 100.2405
-    },
-    {
-      "date": "2026-11-30",
-      "stocks": 100.0356,
-      "bench": 101.9672,
-      "crypto": 101.9002,
-      "port": 100.5964
-    },
-    {
-      "date": "2026-12-01",
-      "stocks": 100.0498,
-      "bench": 102.8201,
-      "crypto": 101.8168,
-      "port": 100.5817
-    },
-    {
-      "date": "2026-12-02",
-      "stocks": 100.052,
-      "bench": 102.7936,
-      "crypto": 99.7949,
-      "port": 99.984
-    },
-    {
-      "date": "2026-12-03",
-      "stocks": 100.072,
-      "bench": 102.8381,
-      "crypto": 97.576,
-      "port": 99.3311
-    },
-    {
-      "date": "2026-12-04",
-      "stocks": 100.0636,
-      "bench": 101.2939,
-      "crypto": 83.3464,
-      "port": 94.9796
-    },
-    {
-      "date": "2026-12-05",
-      "stocks": 100.0636,
-      "bench": 101.2939,
-      "crypto": 80.2992,
-      "port": 93.9379
-    },
-    {
       "date": "2026-12-06",
-      "stocks": 100.0636,
-      "bench": 101.2939,
-      "crypto": 86.7956,
-      "port": 96.2178
+      "stocks": 100.0,
+      "bench": 100.0,
+      "crypto": 108.0901,
+      "port": 102.427
     },
     {
       "date": "2026-12-07",
-      "stocks": 100.0591,
-      "bench": 100.3283,
-      "crypto": 85.4667,
-      "port": 95.7728
+      "stocks": 99.9955,
+      "bench": 99.0468,
+      "crypto": 106.4364,
+      "port": 101.9537
     },
     {
       "date": "2026-12-08",
-      "stocks": 100.0501,
-      "bench": 100.7763,
-      "crypto": 85.4436,
-      "port": 95.759
+      "stocks": 99.9865,
+      "bench": 99.4891,
+      "crypto": 106.4071,
+      "port": 101.9388
     },
     {
       "date": "2026-12-09",
-      "stocks": 100.0323,
-      "bench": 100.8306,
-      "crypto": 89.7596,
-      "port": 97.1982
+      "stocks": 99.9687,
+      "bench": 99.5426,
+      "crypto": 111.7824,
+      "port": 103.471
     },
     {
       "date": "2026-12-10",
-      "stocks": 100.1021,
-      "bench": 97.8742,
-      "crypto": 84.5199,
-      "port": 95.5435
+      "stocks": 100.0385,
+      "bench": 96.624,
+      "crypto": 105.2581,
+      "port": 101.7098
     },
     {
       "date": "2026-12-11",
-      "stocks": 100.097,
-      "bench": 98.1232,
-      "crypto": 84.0467,
-      "port": 95.3796
+      "stocks": 100.0334,
+      "bench": 96.8698,
+      "crypto": 104.6692,
+      "port": 101.5355
     },
     {
       "date": "2026-12-12",
-      "stocks": 100.097,
-      "bench": 98.1232,
-      "crypto": 84.1359,
-      "port": 95.41
+      "stocks": 100.0334,
+      "bench": 96.8698,
+      "crypto": 104.7805,
+      "port": 101.5679
     },
     {
       "date": "2026-12-13",
-      "stocks": 100.097,
-      "bench": 98.1232,
-      "crypto": 84.7554,
-      "port": 95.6207
+      "stocks": 100.0334,
+      "bench": 96.8698,
+      "crypto": 105.5521,
+      "port": 101.7923
     },
     {
       "date": "2026-12-14",
-      "stocks": 100.1333,
-      "bench": 97.0297,
-      "crypto": 81.1487,
-      "port": 94.4243
+      "stocks": 100.0697,
+      "bench": 95.7903,
+      "crypto": 101.0595,
+      "port": 100.5183
     },
     {
       "date": "2026-12-15",
-      "stocks": 100.1351,
-      "bench": 97.0297,
-      "crypto": 81.1487,
-      "port": 94.4255
+      "stocks": 100.0715,
+      "bench": 95.7903,
+      "crypto": 101.0595,
+      "port": 100.5196
     },
     {
       "date": "2026-12-16",
-      "stocks": 100.1351,
-      "bench": 97.0297,
-      "crypto": 81.5242,
-      "port": 94.5566
+      "stocks": 100.0715,
+      "bench": 95.7903,
+      "crypto": 100.7123,
+      "port": 100.416
     }
   ],
   "stats": {
     "portfolio": {
-      "sinceInception": -5.44,
-      "ytd": -5.44,
-      "maxDrawdown": -6.62
+      "sinceInception": 0.42,
+      "ytd": 0.42,
+      "maxDrawdown": -2.95
     },
     "stocks": {
-      "sinceInception": 0.14,
-      "ytd": 0.14,
-      "maxDrawdown": -0.04
+      "sinceInception": 0.07,
+      "ytd": 0.07,
+      "maxDrawdown": -0.03
     },
     "crypto": {
-      "sinceInception": -18.48,
-      "ytd": -18.48,
-      "maxDrawdown": -21.2
+      "sinceInception": 0.71,
+      "ytd": 0.71,
+      "maxDrawdown": -9.9
     },
     "benchmark": {
-      "sinceInception": -2.97,
-      "ytd": -2.97,
-      "maxDrawdown": -5.65
+      "sinceInception": -4.21,
+      "ytd": -4.21,
+      "maxDrawdown": -4.21
     }
   },
   "monthly": {
     "portfolio": {
       "2026": {
-        "11": 0.6,
-        "12": -6.0
+        "12": 0.42
       }
     },
     "benchmark": {
       "2026": {
-        "11": 1.97,
-        "12": -4.84
+        "12": -4.21
       }
     }
   },
   "yearly": {
     "portfolio": {
-      "2026": -5.44
+      "2026": 0.42
     },
     "benchmark": {
-      "2026": -2.97
+      "2026": -4.21
     }
   }
 }

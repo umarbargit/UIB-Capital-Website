@@ -1,6 +1,6 @@
 ---
 title: the top is in (i was early)
-date: 2026-11-24
+date: 2026-12-05
 type: View
 ticker:
 summary: why i'm sitting in crypto and cash while everyone else buys the dip
