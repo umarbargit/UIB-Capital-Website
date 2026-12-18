@@ -97,15 +97,15 @@
     {
       "date": "2026-12-18",
       "stocks": 100.0988,
-      "bench": 98.7721,
-      "crypto": 101.2739,
-      "port": 100.6287
+      "bench": 99.5965,
+      "crypto": 106.3134,
+      "port": 102.1138
     }
   ],
   "stats": {
     "portfolio": {
-      "sinceInception": 0.63,
-      "ytd": 0.63,
+      "sinceInception": 2.11,
+      "ytd": 2.11,
       "maxDrawdown": -3.53
     },
     "stocks": {
@@ -114,34 +114,34 @@
       "maxDrawdown": -0.03
     },
     "crypto": {
-      "sinceInception": 1.27,
-      "ytd": 1.27,
+      "sinceInception": 6.31,
+      "ytd": 6.31,
       "maxDrawdown": -11.78
     },
     "benchmark": {
-      "sinceInception": -1.23,
-      "ytd": -1.23,
+      "sinceInception": -0.4,
+      "ytd": -0.4,
       "maxDrawdown": -5.43
     }
   },
   "monthly": {
     "portfolio": {
       "2026": {
-        "12": 0.63
+        "12": 2.11
       }
     },
     "benchmark": {
       "2026": {
-        "12": -1.23
+        "12": -0.4
       }
     }
   },
   "yearly": {
     "portfolio": {
-      "2026": 0.63
+      "2026": 2.11
     },
     "benchmark": {
-      "2026": -1.23
+      "2026": -0.4
     }
   }
 }
